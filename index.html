@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Matthew Munro</title>
-<meta name="description" content="Matthew Munro — self-taught software developer focused on systems and security. Projects: Genesis Engine, ARGUS.">
+<meta name="description" content="Matthew Munro — self-taught software developer. Systems, AI, and music, built in his spare time.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
@@ -343,7 +343,7 @@ nav {
     <div style="z-index:5; display:flex; flex-direction:column; align-items:center;">
       <div class="hero-eyebrow">Systems · Music · Intelligence</div>
       <h1 class="hero-name"><span class="c">MATT</span><br><span class="m">MUNRO</span></h1>
-      <p class="hero-sub">Building things that shouldn't exist yet</p>
+      <p class="hero-sub">Curious. Self-taught. Always building.</p>
     </div>
     <div class="scroll-cue"><span>Scroll</span><div class="cue-line"></div></div>
     <div class="sec-line"></div>
@@ -354,8 +354,8 @@ nav {
     <div class="cm-tr"></div><div class="cm-bl"></div>
     <div class="id-grid">
       <div>
-        <h2 class="id-h2">Self-taught developer.<br><em>Systems builder</em><br>by compulsion.</h2>
-        <p class="id-p">A computer-science foundation and a habit of shipping real, verifiable software. Currently building an AI game master with a novel deterministic architecture and a structural music search engine that beats a published academic benchmark. Comfortable working alongside AI coding agents to move fast, with the judgment to verify what they produce.</p>
+        <h2 class="id-h2">Self-taught developer.<br><em>Building</em> in my<br>spare time.</h2>
+        <p class="id-p">A computer-science foundation and a habit of shipping real, verifiable software. Currently building an AI game master with a novel deterministic architecture — and, in my spare time, chasing an open question about whether the way music repeats itself is more universal than it first appears. Comfortable working alongside AI coding agents to move fast, with the judgment to verify what they produce.</p>
         <div class="pills">
           <span class="pill c">Python</span>
           <span class="pill c">Rust</span>
@@ -368,19 +368,15 @@ nav {
       </div>
       <div class="stat-col">
         <div class="stat c">
-          <div class="stat-n c">82.1%</div>
-          <div class="stat-l">vs. 54.7% — beat the published academic benchmark</div>
-        </div>
-        <div class="stat m">
-          <div class="stat-n m">17K</div>
-          <div class="stat-l">song corpus, structural matches in ~1ms per query</div>
-        </div>
-        <div class="stat c">
           <div class="stat-n c">BWV 1087</div>
           <div class="stat-l">Bach canon that rendered as a Möbius strip</div>
         </div>
         <div class="stat m">
-          <div class="stat-n m">3</div>
+          <div class="stat-n m">∞</div>
+          <div class="stat-l">Songs that shouldn't sound alike, but somehow do</div>
+        </div>
+        <div class="stat c">
+          <div class="stat-n c">3</div>
           <div class="stat-l">Original systems in production</div>
         </div>
       </div>
@@ -459,27 +455,26 @@ nav {
     </div>
   </section>
 
-  <!-- ── S3: GENESIS ENGINE ── -->
+  <!-- ── S3: SIDE PROJECT ── -->
   <section class="sec proj-sec" id="s3">
     <!-- Info panel LEFT -->
     <div class="proj-info flip">
       <div class="proj-idx">02 / 02</div>
-      <div class="proj-tag-name m">Genesis Engine</div>
-      <h2 class="proj-h">Music as<br>topology</h2>
-      <p class="proj-d">A structural music search engine that fingerprints a song by where and how it repeats itself — reducing each track to a 70-dimension signature and returning matches across a 17,000-song corpus in ~1ms per query. Beats a published academic benchmark 82.1% to 54.7%, and holds that edge at 10x scale. Fully deterministic — no machine learning in the decision path, every claim backed by a reproducible artifact. A GPU-rendered Tonnetz lattice visualizes the structure: pitch class, circle of fifths, minor thirds. Bach's crab canon resolves to a Möbius strip.</p>
+      <div class="proj-tag-name m">Side Project</div>
+      <h2 class="proj-h">Repetition,<br>everywhere.</h2>
+      <p class="proj-d">A personal side project born from a simple question: when a song repeats itself — a chorus, a riff, a progression folding back on itself — does that repetition have a shape? I've been exploring whether structure like that shows up the same way across genres and decades that never touched each other. No product, no roadmap yet — just a question I like sitting with in my spare time.</p>
       <div class="tech-tags">
         <span class="tt">Rust</span>
-        <span class="tt">GLSL Compute</span>
+        <span class="tt">GLSL</span>
         <span class="tt">MIDI</span>
-        <span class="tt">Tonnetz Lattice</span>
       </div>
-      <span class="pbtn m" style="cursor:default; opacity:0.6;">Private repository</span>
+      <span class="pbtn m" style="cursor:default; opacity:0.6;">Not public yet</span>
     </div>
     <!-- Visual RIGHT -->
     <div class="proj-vis" style="background: radial-gradient(ellipse at 70% 50%, rgba(255,0,170,0.04) 0%, transparent 65%);">
       <div class="proj-vis-inner">
         <svg viewBox="0 0 300 300" width="300" height="300" style="animation: float 8s ease-in-out infinite 1.5s;" aria-hidden="true">
-          <!-- Tonnetz lattice -->
+          <!-- structure diagram -->
           <defs>
             <radialGradient id="rmg" cx="50%" cy="50%" r="50%">
               <stop offset="0%" stop-color="#ff00aa" stop-opacity="0.12"/>
@@ -521,7 +516,7 @@ nav {
           <line x1="150" y1="247" x2="182" y2="272" stroke="rgba(255,0,170,0.08)" stroke-width="1"/>
           <line x1="240" y1="242" x2="198" y2="272" stroke="rgba(255,0,170,0.08)" stroke-width="1"/>
           <!-- label -->
-          <text x="150" y="20" text-anchor="middle" font-family="Space Mono" font-size="8" fill="rgba(255,0,170,0.3)" letter-spacing="3">TONNETZ</text>
+          <text x="150" y="20" text-anchor="middle" font-family="Space Mono" font-size="8" fill="rgba(255,0,170,0.3)" letter-spacing="3">STRUCTURE</text>
         </svg>
       </div>
     </div>
